@@ -1,12 +1,12 @@
 # 界面交互演示 · UI Interaction Showcase
 
-一个零依赖的静态站点，把 **154 种常见界面交互与页面显示效果**做成可以直接上手操作的小例子：点、按、拖、滑、输入都可以，毛玻璃、深色模式、瀑布流这类「长相」也能亲手调。
+一个零依赖的静态站点，把 **190 种常见界面交互与页面显示效果**做成可以直接上手操作的小例子：点、按、拖、滑、输入都可以，毛玻璃、深色模式、瀑布流这类「长相」也能亲手调。
 
-A zero-dependency static site with **154 hands-on UI interaction and page-display demos**: click, press, drag, swipe and type your way through them — visual styles such as glassmorphism, dark mode and masonry layouts are adjustable live, too.
+A zero-dependency static site with **190 hands-on UI interaction and page-display demos**: click, press, drag, swipe and type your way through them — visual styles such as glassmorphism, dark mode and masonry layouts are adjustable live, too.
 
 ## 功能 / Features
 
-- **154 个效果 / 154 demos**，分 9 大分类（见下表）/ across 9 categories (table below)
+- **190 个效果 / 190 demos**，分 9 大分类（见下表）/ across 9 categories (table below)
 - **搜索 / Search**：按效果名或关键词过滤 / filter by name or keyword
 - **分类筛选 / Category nav**：顶部胶囊导航跳转到各分类 / pill navigation jumps to each category
 - **命令面板 / Command palette**：`⌘K`（Windows/Linux 为 `Ctrl+K`）打开，输入跳转到任意效果 / press `⌘K` (`Ctrl+K` on Windows/Linux) and jump to any demo
@@ -18,16 +18,16 @@ A zero-dependency static site with **154 hands-on UI interaction and page-displa
 
 | # | 分类 Category | 数量 Count |
 |---|---|---:|
-| 1 | 基础触发 Basic triggers | 15 |
-| 2 | 导航与页面切换 Navigation & page transitions | 19 |
+| 1 | 基础触发 Basic triggers | 21 |
+| 2 | 导航与页面切换 Navigation & page transitions | 22 |
 | 3 | 浮层与弹窗 Overlays & dialogs | 16 |
-| 4 | 选择与输入 Selection & input | 19 |
-| 5 | 列表与数据 Lists & data | 15 |
-| 6 | 反馈与状态 Feedback & status | 15 |
-| 7 | 动效与滚动效果 Motion & scroll effects | 19 |
-| 8 | 高级操作 Advanced interactions | 12 |
-| 9 | 页面显示效果 Page display effects | 24 |
-| | **总计 Total** | **154** |
+| 4 | 选择与输入 Selection & input | 21 |
+| 5 | 列表与数据 Lists & data | 18 |
+| 6 | 反馈与状态 Feedback & status | 20 |
+| 7 | 动效与滚动效果 Motion & scroll effects | 30 |
+| 8 | 高级操作 Advanced interactions | 15 |
+| 9 | 页面显示效果 Page display effects | 27 |
+| | **总计 Total** | **190** |
 
 ## 本地打开 / Run locally
 
@@ -61,6 +61,17 @@ Tried-demo records are stored in your browser's `localStorage` under the key `ui
 
 - 页面中的人名、地名、金额、日期等均为虚构示例。/ All names, places, amounts and dates in the demos are fictional examples.
 - 语音输入演示使用浏览器自带的 Web Speech API（若浏览器支持）；不支持时会给出提示，其余效果不受影响。/ The voice-input demo uses the browser's built-in Web Speech API when available and degrades gracefully otherwise.
+
+
+## 致谢 / Credits
+
+其中 36 种效果（边框描边、液体填充、弹性 Dock、文字解码、撕票根、极光背景等）的灵感来自以下 MIT 许可的开源仓库，效果均以原生 HTML/CSS/JS 重新实现，每张对应卡片底部都标注了来源链接：
+
+36 of the demos (Border Trace, Liquid Fill, Magnetic Dock, Scramble Text, Tear Ticket, Aurora Mesh, …) were inspired by the following MIT-licensed open-source repositories. Each effect was reimplemented in vanilla HTML/CSS/JS, and every corresponding card credits its source:
+
+- [dxstudiobiz-oss/awesome-ui-motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) — 100 zero-dependency CSS UI motion presets (MIT)
+- [raqibnur/hoverui](https://github.com/raqibnur/hoverui) — hover effects for React and Tailwind (MIT)
+- [Ralpberry-Labs/RanjUI](https://github.com/Ralpberry-Labs/RanjUI) — zero-dependency HTML/CSS/JS component library (MIT)
 
 ## 许可证 / License
 
